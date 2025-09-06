@@ -23,6 +23,7 @@ import jakarta.persistence.Entity;
  *     }
  * }
  */
+// No Spring usamos o repository pattern, no Quarkus usamos o activity pattern
 @Entity
 public class MyEntity extends PanacheEntity {
     public String field;
